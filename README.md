@@ -53,4 +53,8 @@ ESP32  →  Blynk cloud  →  index.html (website)
 
 ## Team
 
-Add team member names and college details here.
+Team Leader - Dharmendra Das
+Team Member 1 - Pooja Pratyusha
+Team Member 2 - Ipsita Das
+Team Member 3 - Tanmay Kumar Pradhan
+Team Member 4 - Arnab Kumar Mishra
